@@ -385,7 +385,7 @@ const Q=[
 ];
 
 // Hand-picked daily sets, keyed by day number (0 = 12 Dec 2026). Same order for everyone.
-// Sets run to day 19 (31 Dec 2026). After that, days fall back to a seeded shuffle of the Q pool.
+// Sets run to day 50 (31 Jan 2027). After that, days fall back to a seeded shuffle of the Q pool.
 // [question, [correct, ...wrong (most tempting first)], % correct, fact, wrong-answer weights]
 // % correct are calibrated estimates (common misconceptions pull traps below 25%), not real play data yet.
 const DAILY={
@@ -548,6 +548,254 @@ const DAILY={
 ["What do people in Spain eat at midnight on New Year's Eve for luck?",["12 grapes","12 olives","Lentils","Churros"],59,"One grape for each chime of the clock. Getting all twelve down in time is the hard part.",[40,30,30]],
 ["How long is a year, to the nearest hour?",["365 days 6 hours","Exactly 365 days","364 days 18 hours","366 days"],52,"It's about 365 days, 5 hours and 49 minutes, which is why we add a leap day most four years.",[65,20,15]],
 ["Which planet takes the longest to go round the Sun?",["Neptune","Pluto","Uranus","Saturn"],51,"Neptune takes about 165 Earth years. Pluto takes longer, but it's a dwarf planet.",[50,35,15]]
+],
+20:[ // Fri 1 Jan
+["January is named after which Roman god?",["Janus","Jupiter","Juno","Mars"],71,"Janus was the god of doorways and beginnings. He had two faces, one looking back and one looking ahead.",[45,40,15]],
+["Which ocean lies between Africa and Australia?",["Indian","Pacific","Southern","Atlantic"],86,"It's the third largest ocean, after the Pacific and the Atlantic.",[50,35,15]],
+["Counting second-language speakers too, which language is spoken by the most people?",["English","Mandarin Chinese","Hindi","Spanish"],46,"Mandarin has the most native speakers, but English comes out on top once you count everyone who speaks it, at about 1.5 billion.",[70,15,15]],
+["What is a baby swan called?",["Cygnet","Gosling","Duckling","Cob"],72,"A cob is a male swan and a pen is a female. A gosling is a baby goose.",[45,25,30]],
+["What gives Mars its red colour?",["Iron oxide","Copper oxide","Sulphur","Red algae"],60,"Mars's dust is rich in iron oxide, the same stuff as rust.",[40,35,25]],
+["In which year could people first pay with euro notes and coins?",["2002","1999","2000","1995"],38,"The euro launched for banks and markets in 1999, but the cash didn't arrive until 1 January 2002.",[60,25,15]]
+],
+21:[ // Sat 2 Jan
+["In a well-known 2009 study, how long did it take people to form a new habit, on average?",["About 66 days","21 days","30 days","100 days"],23,"The average was 66 days, with a huge range from 18 to 254. The 21-day figure comes from a 1960 self-help book.",[65,20,15]],
+["What is the largest country in South America?",["Brazil","Argentina","Peru","Colombia"],84,"Brazil covers almost half of the continent.",[60,25,15]],
+["Which element has the chemical symbol Fe?",["Iron","Fluorine","Lead","Francium"],72,"Fe comes from ferrum, Latin for iron. Lead is Pb, from plumbum.",[40,35,25]],
+["Which Shakespeare play includes the line \"To be, or not to be\"?",["Hamlet","Macbeth","King Lear","Othello"],80,"Hamlet is also Shakespeare's longest play.",[45,30,25]],
+["Which is the only bird that can fly backwards?",["Hummingbird","Kingfisher","Swift","Bee-eater"],70,"Hummingbirds can hover, fly backwards and even briefly upside down.",[45,35,20]],
+["Which of these cities is furthest north?",["Rome","New York","Madrid","Beijing"],27,"Rome sits at about 42°N, level with Chicago. Europe feels further north than it is because the Gulf Stream keeps it mild.",[60,25,15]]
+],
+22:[ // Sun 3 Jan
+["J. R. R. Tolkien was born on 3 January 1892. In which country?",["South Africa","England","Wales","Ireland"],21,"He was born in Bloemfontein and came to England with his mother and brother when he was three.",[70,15,15]],
+["What is the capital of Scotland?",["Edinburgh","Glasgow","Aberdeen","Stirling"],85,"Glasgow is bigger, but the Scottish Parliament sits in Edinburgh.",[70,15,15]],
+["What do the angles of a triangle add up to?",["180°","360°","90°","270°"],85,"That's on a flat surface. On a curved one, like a globe, they can add up to more.",[60,25,15]],
+["Which is the fastest bird in a dive?",["Peregrine falcon","Golden eagle","Swift","Ostrich"],63,"In a hunting dive, called a stoop, it can pass 300 km/h.",[55,30,15]],
+["Which ship did Captain Cook sail on his first voyage to Australia?",["Endeavour","Beagle","Victory","Mayflower"],39,"Cook reached Australia's east coast in 1770. The Beagle was Darwin's ship, sixty years later.",[45,30,25]],
+["Roughly how many hairs are on a human head?",["About 100,000","About 10,000","About 1 million","About 500,000"],34,"Blondes tend to have the most, around 150,000, and redheads the fewest.",[40,30,30]]
+],
+23:[ // Mon 4 Jan
+["Louis Braille was born on 4 January 1809. How many dot positions are in a standard braille cell?",["6","8","4","9"],48,"Two columns of three dots give 64 patterns, counting the blank one. That's enough for letters, numbers and punctuation.",[40,30,30]],
+["Which country is Mount Kilimanjaro in?",["Tanzania","Kenya","Uganda","Ethiopia"],66,"At 5,895 m it's the highest mountain in Africa. You can see it from Kenya, which is why many guess wrong.",[70,15,15]],
+["How many chambers does a human heart have?",["4","2","3","6"],78,"Two atria on top collect the blood and two ventricles below pump it out.",[40,40,20]],
+["Who painted Girl with a Pearl Earring?",["Johannes Vermeer","Rembrandt","Frans Hals","Jan van Eyck"],58,"Vermeer painted it around 1665. It hangs in the Mauritshuis in The Hague.",[55,25,20]],
+["Which is Canada's official national summer sport?",["Lacrosse","Baseball","Canoeing","Football"],31,"A 1994 law made ice hockey the national winter sport and lacrosse the summer one.",[40,30,30]],
+["How many countries border Germany?",["9","7","6","11"],29,"Denmark, Poland, Czechia, Austria, Switzerland, France, Luxembourg, Belgium and the Netherlands.",[40,35,25]]
+],
+24:[ // Tue 5 Jan
+["Tonight is Twelfth Night. In Shakespeare's play of that name, who disguises herself as a man?",["Viola","Olivia","Rosalind","Portia"],44,"Viola calls herself Cesario. Rosalind and Portia pull the same trick in other Shakespeare plays.",[45,30,25]],
+["What is the largest lake in Africa?",["Lake Victoria","Lake Tanganyika","Lake Malawi","Lake Chad"],70,"It's shared by Uganda, Kenya and Tanzania, and feeds the White Nile.",[45,30,25]],
+["What is the largest living land animal?",["African elephant","White rhino","Hippo","Giraffe"],90,"A big African bush elephant can weigh 6 tonnes or more.",[40,35,25]],
+["What is the name of the galaxy we live in?",["Milky Way","Andromeda","Whirlpool","Sombrero"],87,"Andromeda is our nearest big neighbour, about 2.5 million light years away.",[60,20,20]],
+["How many people have walked on the Moon?",["12","2","6","24"],39,"Twelve astronauts walked on it between 1969 and 1972. Twenty-four flew there.",[40,35,25]],
+["Can you see the Great Wall of China from the Moon with the naked eye?",["No","Yes, easily","Yes, as a thin line","Only at night"],58,"It's far too narrow. Even from low orbit, astronauts struggle to spot it.",[55,25,20]]
+],
+25:[ // Wed 6 Jan
+["In Italy, who traditionally brings children presents on 6 January?",["La Befana","The Three Kings","Babbo Natale","St Lucia"],41,"Befana is a kindly witch on a broomstick. Good children get sweets and naughty ones get coal. In Spain, it's the Three Kings.",[45,35,20]],
+["Which US state is the largest by area?",["Alaska","Texas","California","Montana"],68,"Alaska is more than twice the size of Texas.",[75,15,10]],
+["How many seconds are in an hour?",["3,600","6,000","360","1,440"],85,"60 × 60. We count time in 60s thanks to the ancient Babylonians.",[40,30,30]],
+["Who invented the World Wide Web?",["Tim Berners-Lee","Vint Cerf","Bill Gates","Steve Jobs"],70,"He proposed it at CERN in 1989. The internet it runs on is older.",[40,35,25]],
+["What colour are flamingo chicks when they hatch?",["Grey","Pink","Orange","Yellow"],33,"Chicks are fluffy and grey. They turn pink from pigments in the algae and shrimp they eat.",[70,15,15]],
+["What is the closest star to Earth?",["The Sun","Proxima Centauri","Sirius","Polaris"],40,"Proxima Centauri is the closest after the Sun, about 4.2 light years away.",[70,20,10]]
+],
+26:[ // Thu 7 Jan
+["Many Orthodox Christians celebrate Christmas on 7 January. Why?",["They use the old Julian calendar","It's the date of the Epiphany","It marks the Three Kings' arrival","A Russian tsar moved it"],63,"The Julian calendar now runs 13 days behind the Gregorian one most of the world uses.",[45,35,20]],
+["What is the capital of Norway?",["Oslo","Bergen","Stockholm","Copenhagen"],82,"Oslo was called Christiania for about 300 years, until 1925.",[40,35,25]],
+["Which animal is known as the 'ship of the desert'?",["Camel","Horse","Donkey","Elephant"],89,"A camel's hump stores fat, not water.",[40,35,25]],
+["Which is the largest moon in the solar system?",["Ganymede","Titan","Our Moon","Europa"],33,"Jupiter's Ganymede is bigger than the planet Mercury. Saturn's Titan is a close second.",[45,35,20]],
+["In which year did the First World War begin?",["1914","1916","1912","1918"],80,"It ended with the armistice of 11 November 1918.",[35,30,35]],
+["Where does a cashew nut grow?",["Under a fruit called the cashew apple","Underground, like peanuts","Inside a hard spiky pod","In bunches on a palm tree"],30,"Each cashew hangs alone from the bottom of the fruit. Its shell holds an irritant, which is why cashews are never sold in their shells.",[40,35,25]]
+],
+27:[ // Fri 8 Jan
+["Elvis Presley was born on 8 January 1935. What is his Memphis mansion called?",["Graceland","Neverland","Paisley Park","Xanadu"],86,"Neverland was Michael Jackson's ranch, and Paisley Park was Prince's studio.",[45,35,20]],
+["Which river flows through Paris?",["Seine","Loire","Rhône","Rhine"],84,"The Loire is France's longest river.",[45,30,25]],
+["What do bees make honey from?",["Nectar","Pollen","Sap","Water"],83,"A single worker bee makes only about a twelfth of a teaspoon of honey in its whole life.",[60,25,15]],
+["What does a seismograph measure?",["Earthquakes","Air pressure","Wind speed","Rainfall"],74,"Seismic comes from the Greek for shaking.",[40,35,25]],
+["Which instrument did Louis Armstrong famously play?",["Trumpet","Saxophone","Trombone","Clarinet"],78,"His nickname, Satchmo, is short for satchel mouth.",[55,25,20]],
+["Which animal has the strongest bite ever measured?",["Saltwater crocodile","Great white shark","Hippo","Lion"],37,"In a 2012 study, a big saltwater crocodile bit down with about 1.7 tonnes of force.",[55,30,15]]
+],
+28:[ // Sat 9 Jan
+["Steve Jobs unveiled the first iPhone on 9 January. In which year?",["2007","2008","2005","2010"],62,"It was 2007, and it went on sale that June. The iPhone 3G followed in 2008.",[50,30,20]],
+["Which country is the ancient city of Petra in?",["Jordan","Egypt","Israel","Lebanon"],66,"The Nabataeans carved Petra into rose-red cliffs over 2,000 years ago.",[45,30,25]],
+["What is the lightest element?",["Hydrogen","Helium","Lithium","Oxygen"],70,"Hydrogen is number 1 on the periodic table, and the most common element in the universe.",[70,20,10]],
+["How many players does a volleyball team have on court?",["6","5","7","8"],63,"Beach volleyball is played two a side.",[40,35,25]],
+["What creature is on the flag of Wales?",["Dragon","Unicorn","Lion","Eagle"],90,"The red dragon, Y Ddraig Goch, became the official Welsh flag in 1959.",[40,35,25]],
+["Roughly how much of an iceberg shows above the water?",["About a tenth","About a third","About a quarter","About half"],46,"Ice is only a little less dense than seawater, so about 90% stays hidden.",[45,35,20]]
+],
+29:[ // Sun 10 Jan
+["The London Underground opened on 10 January 1863. What pulled its first trains?",["Steam engines","Electric engines","Horses","Cables"],52,"Steam trains ran through shallow tunnels with vents to let the smoke out. The first electric line opened in 1890.",[45,30,25]],
+["What is the capital of Argentina?",["Buenos Aires","Santiago","Córdoba","Montevideo"],84,"Santiago is Chile's capital, and Montevideo is Uruguay's, just across the river.",[40,30,30]],
+["What is the most common element in Earth's crust?",["Oxygen","Silicon","Iron","Carbon"],23,"Oxygen makes up nearly half the crust by weight, locked up in rocks. Iron is the most common in Earth as a whole.",[40,40,20]],
+["Who wrote The Odyssey?",["Homer","Virgil","Sophocles","Plato"],72,"Virgil wrote the Aeneid, a Roman epic that follows on from the Trojan War.",[45,30,25]],
+["Roughly how much of the day do koalas sleep?",["Up to 20 hours","About 12 hours","About 8 hours","About 4 hours"],54,"Their eucalyptus diet is low in energy and hard to digest, so they rest a lot.",[55,35,10]],
+["Do hair and nails keep growing after death?",["No","Yes, for a few days","Yes, but only hair","Yes, but only nails"],41,"The skin dries out and shrinks back after death, which makes hair and nails look longer.",[55,25,20]]
+],
+30:[ // Mon 11 Jan
+["Which is the coldest capital city in the world?",["Ulaanbaatar","Moscow","Ottawa","Reykjavik"],37,"Mongolia's capital averages around −1 °C over a whole year, and January nights can drop below −30 °C.",[40,35,25]],
+["Which country is the Taj Mahal in?",["India","Pakistan","Iran","Bangladesh"],92,"Emperor Shah Jahan built it as a tomb for his wife, Mumtaz Mahal.",[40,35,25]],
+["What does 'e.g.' stand for?",["Exempli gratia","Et gratia","Ex grammatica","Exemplum generale"],45,"It's Latin for 'for the sake of example'. 'i.e.' is id est, 'that is'.",[40,35,25]],
+["Which organs filter your blood to make urine?",["Kidneys","Liver","Bladder","Spleen"],80,"Your kidneys filter about 180 litres of fluid from your blood every day, and send most of it back.",[45,40,15]],
+["Which film won the first ever Oscar for Best Picture?",["Wings","The Jazz Singer","Gone with the Wind","Casablanca"],22,"Wings, a silent film about First World War pilots, won at the first ceremony in 1929.",[40,35,25]],
+["Roughly how many languages are spoken in the world today?",["About 7,000","About 2,000","About 700","About 20,000"],40,"Ethnologue counts just over 7,000, and about 40% of them are endangered.",[45,35,20]]
+],
+31:[ // Tue 12 Jan
+["Agatha Christie died on 12 January 1976. Which detective did she create?",["Hercule Poirot","Sherlock Holmes","Inspector Morse","Father Brown"],80,"Poirot appeared in 33 of her novels. She also created Miss Marple.",[50,25,25]],
+["Which is the only country that is also a whole continent?",["Australia","Antarctica","Greenland","India"],85,"Australia is the smallest continent and the sixth largest country.",[45,40,15]],
+["Roughly how fast does light travel?",["About 300,000 km per second","About 300,000 km per hour","About 3,000 km per second","About 30 million km per second"],48,"Light could go round Earth about 7.5 times in one second.",[45,35,20]],
+["In tennis, what is a score of zero called?",["Love","Nil","Duck","Zip"],85,"One theory says it comes from l'oeuf, French for egg, because a zero looks like one.",[40,35,25]],
+["Which country do Lego bricks come from?",["Denmark","Sweden","Germany","Netherlands"],74,"Lego comes from 'leg godt', Danish for 'play well'.",[50,30,20]],
+["Which animal causes the most human deaths each year?",["Mosquito","Snake","Shark","Crocodile"],66,"By spreading malaria and other diseases, mosquitoes cause hundreds of thousands of deaths a year.",[55,25,20]]
+],
+32:[ // Wed 13 Jan
+["What is the largest country in Africa by area?",["Algeria","DR Congo","Sudan","Egypt"],32,"Algeria took the title in 2011, when South Sudan split from Sudan.",[45,35,20]],
+["What is the main ingredient of guacamole?",["Avocado","Lime","Green pepper","Peas"],92,"The name comes from the Aztec word ahuacamolli, meaning avocado sauce.",[45,30,25]],
+["What is a baby hare called?",["A leveret","A kit","A cub","A fawn"],42,"Baby rabbits are kits. Leverets are born with fur and their eyes already open.",[55,25,20]],
+["Who sculpted The Thinker?",["Auguste Rodin","Michelangelo","Donatello","Henry Moore"],61,"It began as a figure of the poet Dante, sitting above Rodin's Gates of Hell.",[45,30,25]],
+["Roughly how much blood does an adult have?",["About 5 litres","About 10 litres","About 8 litres","About 2 litres"],52,"That's about 7 to 8% of body weight.",[40,35,25]],
+["Woolly mammoths were still alive when which of these was built?",["The Great Pyramid of Giza","The Parthenon","The Colosseum","Hadrian's Wall"],39,"A small group lived on Wrangel Island, off Siberia, until about 4,000 years ago, centuries after the pyramid was finished.",[40,35,25]]
+],
+33:[ // Thu 14 Jan
+["Which mountain range is usually taken as the border between Europe and Asia?",["Ural Mountains","Caucasus","Himalayas","Alps"],59,"The Urals run about 2,500 km north to south through Russia.",[55,25,20]],
+["What is a baby goat called?",["A kid","A lamb","A calf","A foal"],85,"Goats were among the first animals people farmed, about 10,000 years ago.",[45,30,25]],
+["After the Moon, what is the brightest natural object in the night sky?",["Venus","Jupiter","Sirius","Mars"],52,"Venus is so bright it can cast shadows on a dark night.",[45,35,20]],
+["Which country was the writer Gabriel García Márquez from?",["Colombia","Mexico","Argentina","Spain"],47,"He wrote One Hundred Years of Solitude and won the Nobel Prize in 1982.",[45,30,25]],
+["What is 15% of 200?",["30","25","35","15"],82,"10% is 20 and 5% is 10, so 15% is 30.",[40,35,25]],
+["Which fish is thought to lay the most eggs?",["Ocean sunfish","Sturgeon","Cod","Salmon"],19,"One ocean sunfish was found carrying about 300 million eggs.",[45,30,25]]
+],
+34:[ // Fri 15 Jan
+["Wikipedia launched on 15 January 2001. What does 'wiki' mean in Hawaiian?",["Quick","Knowledge","Open","Share"],47,"Its inventor, Ward Cunningham, named his editing software after the Wiki Wiki shuttle buses at Honolulu airport.",[40,35,25]],
+["Which sea separates Europe from Africa?",["Mediterranean Sea","Red Sea","Black Sea","Caspian Sea"],82,"At the Strait of Gibraltar the two continents are only about 14 km apart.",[50,30,20]],
+["What do you call animals that are mostly active at night?",["Nocturnal","Diurnal","Crepuscular","Hibernal"],88,"Animals most active at dawn and dusk, like deer and rabbits, are crepuscular.",[40,40,20]],
+["Who set out the three laws of motion?",["Isaac Newton","Galileo Galilei","Albert Einstein","Johannes Kepler"],82,"He published them in his Principia in 1687.",[40,35,25]],
+["What is miso mainly made from?",["Soybeans","Rice","Seaweed","Fish"],61,"Miso is a fermented soybean paste, often with rice or barley mixed in.",[40,30,30]],
+["How many bones does a shark have?",["None","About 100","About 200","About 300"],44,"A shark's skeleton is made of cartilage, the same bendy stuff as your ears and nose.",[45,30,25]]
+],
+35:[ // Sat 16 Jan
+["What is the smallest ocean?",["Arctic","Southern","Indian","Atlantic"],72,"The Arctic is mostly covered in sea ice, which grows each winter and shrinks each summer.",[60,25,15]],
+["What is the capital of Ireland?",["Dublin","Belfast","Cork","Galway"],92,"Its name comes from the Irish Dubh Linn, meaning black pool.",[55,25,20]],
+["What is the pH of pure water?",["7","0","14","1"],70,"Below 7 is acidic and above 7 is alkaline. Lemon juice is about 2.",[40,35,25]],
+["Who released Thriller, the best-selling album of all time?",["Michael Jackson","Prince","Madonna","Whitney Houston"],86,"It came out in 1982 and is estimated to have sold around 70 million copies.",[40,35,25]],
+["What is a group of lions called?",["A pride","A pack","A troop","A herd"],84,"Most of the hunting in a pride is done by the lionesses.",[45,30,25]],
+["Which language does the word 'robot' come from?",["Czech","Japanese","Russian","German"],34,"It was first used in Karel Čapek's 1920 play R.U.R., from robota, meaning forced labour.",[40,35,25]]
+],
+36:[ // Sun 17 Jan
+["Muhammad Ali was born on 17 January 1942. What was his birth name?",["Cassius Clay","Sonny Liston","Joe Frazier","George Foreman"],78,"He changed his name in 1964, the year he first became world heavyweight champion.",[45,30,25]],
+["Which is the largest country in the world by area?",["Russia","Canada","China","USA"],90,"Russia spans 11 time zones.",[55,25,20]],
+["Which of these animals can live the longest?",["Giant tortoise","Elephant","Parrot","Horse"],74,"Jonathan, a giant tortoise on St Helena, is thought to have hatched around 1832.",[40,35,25]],
+["Who wrote The Very Hungry Caterpillar?",["Eric Carle","Dr. Seuss","Roald Dahl","Julia Donaldson"],55,"It came out in 1969 and has sold over 50 million copies.",[40,30,30]],
+["Benjamin Franklin, born on 17 January 1706, famously tested lightning with what?",["A kite","A church spire","A hot-air balloon","A ship's mast"],79,"He is said to have flown it in a thunderstorm in 1752, which was very dangerous.",[40,35,25]],
+["Which country's national anthem has no official words?",["Spain","Switzerland","Belgium","Canada"],26,"Words have been written for the Marcha Real at times, but none are official, so Spain's players stay quiet before matches.",[40,35,25]]
+],
+37:[ // Mon 18 Jan
+["A. A. Milne was born on 18 January 1882. The real bear that Winnie-the-Pooh was named after came from where?",["Canada","England","Russia","USA"],34,"Winnipeg, a black bear from Canada, lived at London Zoo, where Milne's son Christopher Robin loved to visit her.",[45,30,25]],
+["Which country is the island of Bali part of?",["Indonesia","Thailand","Philippines","Malaysia"],76,"Indonesia has about 17,000 islands. Unlike most of the country, Bali is mainly Hindu.",[45,35,20]],
+["Which part of the eye controls how much light gets in?",["Iris","Pupil","Retina","Cornea"],55,"The pupil is the hole. The iris is the coloured ring of muscle that makes it bigger or smaller.",[60,25,15]],
+["How many lines does a sonnet have?",["14","12","10","16"],54,"Shakespeare wrote 154 of them.",[35,35,30]],
+["Which country won the 2022 FIFA World Cup?",["Argentina","France","Brazil","Croatia"],80,"Argentina beat France on penalties in Qatar, after a 3–3 draw.",[55,25,20]],
+["Which is wider from side to side?",["Australia","The Moon","They're about the same","Pluto"],26,"Australia is about 4,000 km across from east to west. The Moon is about 3,475 km across.",[55,30,15]]
+],
+38:[ // Tue 19 Jan
+["Edgar Allan Poe was born on 19 January 1809. Which bird says 'Nevermore' in his famous poem?",["A raven","A crow","An owl","A parrot"],85,"The Raven made Poe famous in 1845. Baltimore's American football team is named after it.",[45,30,25]],
+["Which country does the island of Sicily belong to?",["Italy","Greece","Malta","Spain"],90,"Sicily is the largest island in the Mediterranean.",[40,40,20]],
+["Roughly how long is the human small intestine?",["About 6 metres","About 1 metre","About 20 metres","About 50 cm"],37,"It's coiled up tightly. The large intestine is wider but only about 1.5 m long.",[40,40,20]],
+["Which artist is famous for painting water lilies?",["Claude Monet","Édouard Manet","Pierre-Auguste Renoir","Paul Cézanne"],74,"He painted about 250 of them, mostly of the pond in his garden at Giverny.",[50,30,20]],
+["In darts, what is the highest score possible with three darts?",["180","170","150","300"],72,"Three treble 20s. 170 is the highest checkout, because you have to finish on a double.",[40,35,25]],
+["How many moons does Mars have?",["2","0","1","4"],40,"Phobos and Deimos are small and lumpy, and may be captured asteroids.",[40,40,20]]
+],
+39:[ // Wed 20 Jan
+["On which date does a new US president's term begin?",["20 January","1 January","4 March","4 July"],56,"It moved from 4 March to 20 January in 1937, to shorten the wait after the November election.",[45,30,25]],
+["Which is the biggest Scandinavian country by area?",["Sweden","Norway","Finland","Denmark"],43,"Sweden covers about 450,000 km² and Norway about 385,000 km². Finland is Nordic but not usually counted as Scandinavian.",[60,30,10]],
+["What is absolute zero in Celsius?",["About −273 °C","About −459 °C","About −100 °C","About −1,000 °C"],52,"It's −273.15 °C, the coldest anything can get. −459.67 is the same point in Fahrenheit.",[45,30,25]],
+["Who painted The Scream?",["Edvard Munch","Vincent van Gogh","Gustav Klimt","Egon Schiele"],70,"Munch made several versions in paint and pastel. One sold for nearly $120 million in 2012.",[45,30,25]],
+["How many stars are on the flag of the USA?",["50","13","48","52"],86,"One for each state. The 13 stripes stand for the original colonies.",[40,35,25]],
+["Which animal can survive being frozen solid?",["Wood frog","Arctic fox","Polar bear","Snowshoe hare"],41,"Up to about two-thirds of its body water turns to ice. Its heart stops, then starts again when it thaws.",[45,30,25]]
+],
+40:[ // Thu 21 Jan
+["Concorde's first passenger flights took off on 21 January 1976. Roughly how long did it take to fly London to New York?",["About 3.5 hours","About 1.5 hours","About 5 hours","About 6 hours"],47,"It cruised at about twice the speed of sound, so passengers landed earlier, by the clock, than they took off.",[45,35,20]],
+["Which of these capitals is furthest north?",["Reykjavik","Helsinki","Oslo","Moscow"],62,"Reykjavik sits at about 64°N, just south of the Arctic Circle.",[45,35,20]],
+["What is the main ingredient of paella?",["Rice","Pasta","Potatoes","Couscous"],88,"It comes from Valencia, where the classic version has chicken, rabbit and beans, not seafood.",[40,35,25]],
+["Diamonds are made of which element?",["Carbon","Silicon","Boron","Calcium"],70,"Diamond and pencil graphite are both pure carbon, just arranged differently.",[45,30,25]],
+["Who directed the film Jaws?",["Steven Spielberg","George Lucas","Martin Scorsese","Francis Ford Coppola"],80,"Spielberg was 27, and the mechanical shark kept breaking, so he showed it far less than planned.",[45,30,25]],
+["Which country has three capital cities?",["South Africa","Bolivia","Netherlands","Switzerland"],48,"Pretoria is the seat of government, Cape Town of parliament and Bloemfontein of the top appeal court.",[45,35,20]]
+],
+41:[ // Fri 22 Jan
+["Where do polar bears and penguins meet in the wild?",["Nowhere","Alaska","Antarctica","Greenland"],74,"Polar bears live in the Arctic and nearly all penguins in the Southern Hemisphere, so they only meet in zoos.",[40,35,25]],
+["What is the capital of South Korea?",["Seoul","Busan","Pyongyang","Incheon"],90,"About half of South Korea's 51 million people live in and around Seoul.",[40,35,25]],
+["Which gas makes up most of the air you breathe out?",["Nitrogen","Carbon dioxide","Oxygen","Water vapour"],21,"Breath out is about 78% nitrogen, 16% oxygen and only about 4% carbon dioxide.",[65,25,10]],
+["Whose diary, written in hiding in Amsterdam, became one of the most read books in the world?",["Anne Frank","Etty Hillesum","Corrie ten Boom","Hannah Arendt"],88,"She wrote it between 1942 and 1944. Her father Otto, the only one of the family to survive, had it published in 1947.",[40,35,25]],
+["How many points is a touchdown worth in American football?",["6","7","3","5"],58,"Teams can add one more point with a kick afterwards, or two with a play from close range.",[55,25,20]],
+["Why does ice float?",["It's less dense than water","It traps air bubbles","It's colder than the water","Salt in the water pushes it up"],61,"Water expands by about 9% when it freezes, which is also why frozen pipes burst.",[45,35,20]]
+],
+42:[ // Sat 23 Jan
+["Which is the highest waterfall in the world?",["Angel Falls","Victoria Falls","Niagara Falls","Iguazu Falls"],59,"Venezuela's Angel Falls drops 979 m, nearly 20 times the height of Niagara.",[45,35,20]],
+["Which country is the Great Barrier Reef in?",["Australia","Indonesia","Philippines","New Zealand"],92,"It's the largest structure built by living things, and can be seen from orbit.",[40,30,30]],
+["What do you call a word that reads the same backwards?",["Palindrome","Anagram","Homonym","Acronym"],82,"'Level' is a palindrome. 'Listen' and 'silent' are anagrams.",[55,25,20]],
+["How many legs does a lobster have?",["10","8","6","12"],38,"Lobsters are decapods, meaning ten-footed. The front pair carry the big claws.",[55,25,20]],
+["Roughly how many people could the Colosseum hold?",["About 50,000","About 15,000","About 150,000","About 5,000"],44,"Estimates run from 50,000 to 80,000 spectators. It opened in 80 AD.",[50,30,20]],
+["Which way does water swirl down a plughole in the Southern Hemisphere?",["Either way","Clockwise","Anticlockwise","It doesn't swirl"],28,"The Coriolis effect is far too weak in a sink. The shape of the basin and how the water was already moving decide it.",[45,40,15]]
+],
+43:[ // Sun 24 Jan
+["Gold was found at Sutter's Mill on 24 January 1848, starting a famous gold rush. In which US state?",["California","Alaska","Nevada","Colorado"],78,"Around 300,000 people rushed in. San Francisco's 49ers are named after them.",[40,35,25]],
+["What is the capital of Poland?",["Warsaw","Kraków","Gdańsk","Prague"],80,"Kraków was the capital until the king moved to Warsaw in 1596.",[40,30,30]],
+["Roughly what share of your bones are in your hands and feet?",["About half","About a quarter","About a third","About a tenth"],33,"Each hand has 27 bones and each foot 26, which makes 106 of your 206.",[40,35,25]],
+["Who composed The Four Seasons?",["Antonio Vivaldi","Johann Sebastian Bach","Wolfgang Amadeus Mozart","George Frideric Handel"],72,"Vivaldi was a priest, nicknamed the Red Priest for his red hair.",[40,35,25]],
+["In chess, which piece can only move diagonally?",["Bishop","Knight","Queen","Rook"],82,"Each player starts with two, one on light squares and one on dark.",[45,35,20]],
+["Which animal has the largest eyes?",["Colossal squid","Blue whale","Giant octopus","Ostrich"],46,"Its eyes are about 27 cm across, bigger than a football.",[45,30,25]]
+],
+44:[ // Mon 25 Jan
+["On Burns Night, 25 January, which dish gets a poem read to it?",["Haggis","Black pudding","Shortbread","Scotch pie"],82,"Burns wrote Address to a Haggis in 1786. Guests toast it with whisky.",[45,35,20]],
+["What is the capital of Portugal?",["Lisbon","Porto","Madrid","Faro"],85,"An earthquake and tsunami destroyed much of Lisbon in 1755.",[40,35,25]],
+["What is molten rock called while it's still underground?",["Magma","Lava","Basalt","Pumice"],72,"Magma becomes lava once it reaches the surface.",[70,20,10]],
+["Which Scottish inventor is often credited with the first working television?",["John Logie Baird","Alexander Graham Bell","Thomas Edison","James Watt"],50,"Baird showed moving pictures to an audience in London in January 1926.",[45,35,20]],
+["How many sides does a heptagon have?",["7","6","8","9"],58,"Hepta- is Greek for seven, so a heptathlon has seven events.",[40,35,25]],
+["Roughly how many islands does Scotland have?",["About 790","About 90","About 200","About 2,000"],27,"About 790 offshore islands, and fewer than 100 of them have people living on them.",[40,35,25]]
+],
+45:[ // Tue 26 Jan
+["Australia Day, 26 January, marks the founding of the first British colony in Australia in 1788. Where?",["Sydney","Melbourne","Perth","Hobart"],75,"The First Fleet landed at Botany Bay first, then moved a few kilometres north to Sydney Cove.",[40,35,25]],
+["What is the capital of India?",["New Delhi","Mumbai","Kolkata","Bangalore"],78,"Kolkata, then called Calcutta, was the capital of British India until 1911.",[60,25,15]],
+["Which of these mammals lays eggs?",["Platypus","Kangaroo","Koala","Wombat"],72,"The platypus and the echidnas are the only mammals that lay eggs.",[45,30,25]],
+["What kind of instrument is a didgeridoo?",["A wind instrument","A drum","A string instrument","A rattle"],80,"It's traditionally made from a eucalyptus branch hollowed out by termites.",[35,35,30]],
+["Which tennis Grand Slam is played in January?",["Australian Open","US Open","French Open","Wimbledon"],83,"It's played in Melbourne, in the heat of the Australian summer.",[40,35,25]],
+["Which snake has the most toxic venom?",["Inland taipan","Black mamba","King cobra","Rattlesnake"],39,"It lives in remote central Australia and is shy, so it has rarely bitten anyone.",[50,35,15]]
+],
+46:[ // Wed 27 Jan
+["Mozart was born on 27 January 1756. In which city?",["Salzburg","Vienna","Prague","Munich"],51,"He later moved to Vienna, where he died aged 35.",[70,15,15]],
+["What is the capital of Kenya?",["Nairobi","Mombasa","Kampala","Addis Ababa"],72,"Nairobi has a national park inside the city limits, with lions and giraffes.",[40,35,25]],
+["What is the largest kind of penguin?",["Emperor","King","Macaroni","Gentoo"],62,"Emperors stand over a metre tall and breed in the Antarctic winter.",[65,20,15]],
+["What is the smallest unit of life?",["The cell","The atom","The molecule","The gene"],75,"Your body is made of around 30 trillion of them.",[45,30,25]],
+["Which instruments make up a string quartet?",["Two violins, a viola and a cello","Four violins","A violin, a viola, a cello and a double bass","Two violins and two cellos"],61,"Haydn wrote so many and shaped the form so much that he's called the father of the string quartet.",[40,35,25]],
+["Roughly how old was Mozart when he wrote his first symphony?",["8","14","18","5"],23,"He wrote it in London in 1764, aged eight. He was already composing short pieces at five.",[45,35,20]]
+],
+47:[ // Thu 28 Jan
+["What is January's birthstone?",["Garnet","Ruby","Amethyst","Sapphire"],41,"Amethyst is February's and ruby is July's.",[45,35,20]],
+["What is the capital of Thailand?",["Bangkok","Phuket","Chiang Mai","Hanoi"],88,"Its full ceremonial name is one of the longest place names in the world.",[40,35,25]],
+["Measured against the stars, how long does Earth take to spin once?",["About 23 hours 56 minutes","Exactly 24 hours","About 24 hours 4 minutes","About 25 hours"],29,"That's a sidereal day. The extra four minutes in a 24-hour day come from Earth moving along its orbit.",[55,30,15]],
+["Which novel begins \"Call me Ishmael\"?",["Moby-Dick","Treasure Island","Robinson Crusoe","The Old Man and the Sea"],62,"Herman Melville's book sold poorly when it came out in 1851.",[40,35,25]],
+["Which country did chess come from?",["India","Persia","China","Russia"],47,"It grew from chaturanga, played in India by the 600s, and reached Europe through Persia.",[40,35,25]],
+["Which is the only number whose letters, spelled out in English, are in alphabetical order?",["Forty","Eight","Hundred","Six"],18,"F, O, R, T, Y. And 'one' is spelled in reverse alphabetical order.",[35,35,30]]
+],
+48:[ // Fri 29 Jan
+["Karl Benz patented his motor car on 29 January 1886. How many wheels did it have?",["3","4","2","6"],44,"The Benz Patent-Motorwagen had a single front wheel and a top speed of about 16 km/h.",[60,20,20]],
+["What is the capital of Hungary?",["Budapest","Bucharest","Vienna","Belgrade"],80,"It was formed in 1873 by joining Buda and Pest, on either side of the Danube, along with Óbuda.",[55,25,20]],
+["What do you call a scientist who studies the weather?",["Meteorologist","Climatologist","Astronomer","Geologist"],76,"Meteorology comes from the Greek meteoros, meaning high in the air. It has nothing to do with meteors.",[40,35,25]],
+["Which colour of visible light has the longest wavelength?",["Red","Violet","Blue","Green"],48,"Red light waves are about 700 nanometres long, nearly twice as long as violet's.",[55,30,15]],
+["Which country hosted the first modern Olympic Games in 1896?",["Greece","France","UK","USA"],76,"Athens hosted them. The man behind them, Pierre de Coubertin, was French.",[55,25,20]],
+["How do dolphins sleep?",["Half their brain at a time","They never sleep","Lying on the seabed","Only for seconds at a time"],50,"One half of the brain rests while the other keeps watch and remembers to breathe.",[40,35,25]]
+],
+49:[ // Sat 30 Jan
+["The Beatles gave their last live performance on 30 January 1969. Where?",["On a rooftop in London","The Cavern Club, Liverpool","Shea Stadium, New York","Candlestick Park, San Francisco"],55,"They played on the roof of their Apple offices on Savile Row until the police arrived.",[40,30,30]],
+["Which city is famous for its canals and gondolas?",["Venice","Amsterdam","Bruges","Florence"],94,"Venice is built on over 100 small islands, linked by more than 400 bridges.",[55,25,20]],
+["Which blood cells fight infection?",["White blood cells","Platelets","Red blood cells","Plasma"],80,"Platelets help blood clot, and red cells carry oxygen.",[45,35,20]],
+["Who painted Guernica?",["Pablo Picasso","Salvador Dalí","Joan Miró","Francisco Goya"],74,"It shows the 1937 bombing of the Basque town of Guernica during the Spanish Civil War.",[45,30,25]],
+["How many players are on a cricket team?",["11","9","13","15"],74,"Only 11 play, but a 12th man can come on to field as a substitute.",[35,35,30]],
+["What is the most common eye colour in the world?",["Brown","Blue","Hazel","Green"],64,"Somewhere between 70% and 80% of people have brown eyes. Green is the rarest of the main colours.",[60,25,15]]
+],
+50:[ // Sun 31 Jan
+["January's full moon is traditionally called what?",["Wolf Moon","Snow Moon","Cold Moon","Harvest Moon"],48,"The Snow Moon is February's and the Cold Moon is December's. The Harvest Moon is the one nearest the autumn equinox.",[40,35,25]],
+["What is the capital of the Netherlands?",["Amsterdam","The Hague","Rotterdam","Utrecht"],52,"The constitution names Amsterdam, but the government and parliament sit in The Hague.",[75,15,10]],
+["Roughly how old is Earth?",["About 4.5 billion years","About 13.8 billion years","About 45 million years","About 6,000 years"],70,"13.8 billion years is the age of the whole universe.",[45,35,20]],
+["Strictly speaking, what is Big Ben?",["The great bell","The clock tower","The clock face","The minute hand"],43,"The tower was renamed Elizabeth Tower in 2012, for the Queen's Diamond Jubilee.",[70,20,10]],
+["Which sport is played on ice with brooms and stones?",["Curling","Bandy","Bobsleigh","Ice hockey"],92,"Many curling stones are made from granite quarried on Ailsa Craig, a Scottish island.",[40,30,30]],
+["How many countries are there in Africa?",["54","45","61","38"],39,"54 countries are UN members. The newest, South Sudan, became independent in 2011.",[40,30,30]]
 ]
 };
 
